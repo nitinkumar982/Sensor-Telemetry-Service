@@ -1,9 +1,9 @@
 # Sensor Telemetry Service
 
-![CI](https://github.com/<your-username>/sensor-telemetry-service/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/nitinkumar982/sensor-telemetry-service/actions/workflows/ci.yml/badge.svg)
 
 REST API to **ingest, store and query time-series sensor readings**, built as the backend for my
-[Mini BMC firmware project](https://github.com/<your-username>/mini-bmc) (BME280 temperature/humidity/pressure, INA219 voltage/current).
+[Mini BMC firmware project](https://github.com/nitinkumar982/mini-bmc) (BME280 temperature/humidity/pressure, INA219 voltage/current).
 
 **Stack:** Python 3.12 · FastAPI · SQLAlchemy 2.0 · PostgreSQL 16 · Docker · GitHub Actions
 
